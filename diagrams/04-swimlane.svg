@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="1155" viewBox="0 0 1140 1155" font-family="DejaVu Sans, Vazirmatn, Tahoma, sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1L9 5L1 9z" fill="#334155"/></marker></defs>
+<rect width="1140" height="1155" fill="white"/>
+<rect x="855.0" y="10" width="285" height="1135" fill="#dbeafe" fill-opacity="0.25" stroke="#2563eb" stroke-width="2"/>
+<rect x="855.0" y="10" width="285" height="60" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="997.5" y="48.0" text-anchor="middle" font-size="22" font-weight="bold" fill="#0f172a">کاربر</text>
+<rect x="570.0" y="10" width="285" height="1135" fill="#dcfce7" fill-opacity="0.25" stroke="#16a34a" stroke-width="2"/>
+<rect x="570.0" y="10" width="285" height="60" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="712.5" y="48.0" text-anchor="middle" font-size="22" font-weight="bold" fill="#0f172a">گوشی اصلی</text>
+<rect x="285.0" y="10" width="285" height="1135" fill="#ffedd5" fill-opacity="0.25" stroke="#ea580c" stroke-width="2"/>
+<rect x="285.0" y="10" width="285" height="60" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text x="427.5" y="48.0" text-anchor="middle" font-size="22" font-weight="bold" fill="#0f172a">سرور واتس‌اپ</text>
+<rect x="0.0" y="10" width="285" height="1135" fill="#ede9fe" fill-opacity="0.25" stroke="#7c3aed" stroke-width="2"/>
+<rect x="0.0" y="10" width="285" height="60" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="142.5" y="48.0" text-anchor="middle" font-size="22" font-weight="bold" fill="#0f172a">دستگاه همراه</text>
+<circle cx="997.5" cy="107" r="11" fill="#0f172a"/>
+<line x1="997.5" y1="118" x2="997.5" y2="135.0" stroke="#334155" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="872.5" y="135.0" width="250" height="60" rx="16" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="997.5" y="160.0" text-anchor="middle" font-size="16" fill="#0f172a">بخش دستگاه‌های متصل را</text>
+<text x="997.5" y="182.0" text-anchor="middle" font-size="16" fill="#0f172a">باز و اتصال دستگاه را می‌زند</text>
+<rect x="17.5" y="235.0" width="250" height="60" rx="16" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="142.5" y="260.0" text-anchor="middle" font-size="16" fill="#0f172a">کد QR نمایش</text>
+<text x="142.5" y="282.0" text-anchor="middle" font-size="16" fill="#0f172a">می‌دهد</text>
+<rect x="872.5" y="335.0" width="250" height="60" rx="16" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="997.5" y="360.0" text-anchor="middle" font-size="16" fill="#0f172a">قفل گوشی را باز و</text>
+<text x="997.5" y="382.0" text-anchor="middle" font-size="16" fill="#0f172a">QR را اسکن می‌کند</text>
+<rect x="587.5" y="435.0" width="250" height="60" rx="16" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="712.5" y="460.0" text-anchor="middle" font-size="16" fill="#0f172a">همراه را تأیید و بسته‌ی</text>
+<text x="712.5" y="482.0" text-anchor="middle" font-size="16" fill="#0f172a">پیام‌های اخیر را رمز می‌کند</text>
+<rect x="302.5" y="535.0" width="250" height="60" rx="16" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text x="427.5" y="560.0" text-anchor="middle" font-size="16" fill="#0f172a">بسته‌ی رمزشده را به</text>
+<text x="427.5" y="582.0" text-anchor="middle" font-size="16" fill="#0f172a">دستگاه همراه می‌رساند</text>
+<rect x="17.5" y="635.0" width="250" height="60" rx="16" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="142.5" y="660.0" text-anchor="middle" font-size="16" fill="#0f172a">بسته را رمزگشایی و</text>
+<text x="142.5" y="682.0" text-anchor="middle" font-size="16" fill="#0f172a">گفتگوها را نشان می‌دهد</text>
+<polygon points="427.5,717.0 547.5,765 427.5,813.0 307.5,765" fill="#fef9c3" stroke="#ca8a04" stroke-width="2"/>
+<text x="427.5" y="760.0" text-anchor="middle" font-size="16" fill="#0f172a">گوشی اصلی ظرف</text>
+<text x="427.5" y="782.0" text-anchor="middle" font-size="16" fill="#0f172a">۱۴ روز وارد شده؟</text>
+<rect x="17.5" y="869.0" width="250" height="60" rx="16" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="142.5" y="894.0" text-anchor="middle" font-size="16" fill="#0f172a">متصل می‌ماند و مستقل</text>
+<text x="142.5" y="916.0" text-anchor="middle" font-size="16" fill="#0f172a">پیام دریافت می‌کند</text>
+<rect x="302.5" y="969.0" width="250" height="60" rx="16" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text x="427.5" y="994.0" text-anchor="middle" font-size="16" fill="#0f172a">همه‌ی دستگاه‌های همراه را</text>
+<text x="427.5" y="1016.0" text-anchor="middle" font-size="16" fill="#0f172a">خودکار خارج می‌کند</text>
+<path d="M872.5,165.0 L142.5,165.0 L142.5,235.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#ar)"/>
+<path d="M267.5,265.0 L997.5,265.0 L997.5,335.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#ar)"/>
+<path d="M872.5,365.0 L712.5,365.0 L712.5,435.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#ar)"/>
+<path d="M587.5,465.0 L427.5,465.0 L427.5,535.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#ar)"/>
+<path d="M302.5,565.0 L142.5,565.0 L142.5,635.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#ar)"/>
+<path d="M267.5,665.0 L427.5,665.0 L427.5,717.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#ar)"/>
+<path d="M307.5,765.0 L142.5,765.0 L142.5,869.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="251.5" y="737" width="60" height="22" rx="4" fill="white"/><text x="281.5" y="754" text-anchor="middle" font-size="15" fill="#0f172a">بله</text>
+<path d="M427.5,813.0 L427.5,969.0" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="425.5" y="815.0" width="60" height="22" rx="4" fill="white"/><text x="455.5" y="832.0" text-anchor="middle" font-size="15" fill="#0f172a">خیر</text>
+<circle cx="142.5" cy="977.0" r="13" fill="white" stroke="#0f172a" stroke-width="3"/><circle cx="142.5" cy="977.0" r="8" fill="#0f172a"/>
+<line x1="142.5" y1="942.0" x2="142.5" y2="964.0" stroke="#334155" stroke-width="2" marker-end="url(#ar)"/>
+<circle cx="427.5" cy="1077.0" r="13" fill="white" stroke="#0f172a" stroke-width="3"/><circle cx="427.5" cy="1077.0" r="8" fill="#0f172a"/>
+<line x1="427.5" y1="1042.0" x2="427.5" y2="1064.0" stroke="#334155" stroke-width="2" marker-end="url(#ar)"/>
+</svg>

@@ -1,0 +1,18 @@
+digraph ERD {
+  rankdir=LR; nodesep=0.6; ranksep=1.1; pad=0.25; bgcolor="white";
+  node [fontname="DejaVu Sans", fontsize=13, shape=box, style=filled, fillcolor="#e0e7ff", color="#4f46e5", penwidth=1.6];
+  edge [fontname="DejaVu Sans", fontsize=12, color="#475569", arrowhead=none];
+  Account [label="حساب\n(Account)"];
+  Device  [label="دستگاه\n(Device)"];
+  Chat    [label="گفتگو\n(Chat)"];
+  Message [label="پیام\n(Message)"];
+  Media   [label="رسانه\n(Media)"];
+  Call    [label="تماس\n(Call)"];
+  Backup  [label="پشتیبان\n(Backup)"];
+  Account -> Device  [label="۱ : ۱..۵"];
+  Account -> Chat    [label="N : M\n(عضویت)"];
+  Chat    -> Message [label="۱ : N"];
+  Message -> Media   [label="۱ : ۰..N"];
+  Account -> Call    [label="N : M"];
+  Account -> Backup  [label="۱ : ۰..۱"];
+}

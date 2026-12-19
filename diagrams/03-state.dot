@@ -1,0 +1,22 @@
+digraph STD {
+  rankdir=TB; splines=true; nodesep=0.9; ranksep=0.55; pad=0.25; bgcolor="white";
+  node [fontname="DejaVu Sans", fontsize=14, shape=box, style="rounded,filled", fillcolor="#e0e7ff", color="#4f46e5", penwidth=1.6, margin="0.22,0.1"];
+  edge [fontname="DejaVu Sans", fontsize=12, color="#475569", arrowsize=0.8];
+  init [shape=circle, label="", width=0.25, style=filled, fillcolor="#0f172a", color="#0f172a"];
+  fin  [shape=doublecircle, label="", width=0.22, style=filled, fillcolor="#0f172a", color="#0f172a"];
+  Composing [label="در حال نوشتن\n(Composing)"];
+  Pending   [label="آیکن ساعت\n(Pending)", fillcolor="#fef9c3", color="#ca8a04"];
+  Sent      [label="یک تیک خاکستری\n(Sent)", fillcolor="#dbeafe", color="#2563eb"];
+  Delivered [label="دو تیک خاکستری\n(Delivered)", fillcolor="#dbeafe", color="#2563eb"];
+  Read      [label="دو تیک آبی\n(Read)", fillcolor="#dcfce7", color="#16a34a"];
+  Hidden    [label="خوانده‌شده، تیک‌ها خاکستری\n(رسید خواندن خاموش)", fillcolor="#f1f5f9", color="#64748b"];
+  init -> Composing;
+  Composing -> Pending   [label="  رویداد: زدن دکمه ارسال\n  عمل: رمزنگاری و ارسال"];
+  Pending -> Pending     [label="  رویداد: اتصال قطع است\n  عمل: ماندن در صف"];
+  Pending -> Sent        [label="  رویداد: پیام به سرور رسید\n  عمل: نمایش یک تیک"];
+  Sent -> Delivered      [label="  رویداد: رسیدن به گوشی یا\n  دستگاه متصل گیرنده\n  عمل: نمایش دو تیک"];
+  Delivered -> Read      [label="  رویداد: گیرنده گفتگو را باز کرد\n  عمل: تیک‌ها آبی می‌شوند"];
+  Delivered -> Hidden    [label="  رویداد: گیرنده خواند\n  (رسید خواندن خاموش)\n  عمل: بدون تغییر"];
+  Read -> fin; Hidden -> fin;
+  {rank=same; Read; Hidden;}
+}

@@ -1,0 +1,28 @@
+digraph ACT {
+  rankdir=TB; splines=true; nodesep=0.35; ranksep=0.3; pad=0.25; bgcolor="white";
+  node [fontname="DejaVu Sans", fontsize=13, shape=box, style="rounded,filled", fillcolor="#e0e7ff", color="#4f46e5", penwidth=1.5, margin="0.16,0.07"];
+  edge [fontname="DejaVu Sans", fontsize=12, color="#475569", arrowsize=0.75];
+  start [shape=circle, label="", width=0.25, style=filled, fillcolor="#0f172a", color="#0f172a"];
+  endN  [shape=doublecircle, label="", width=0.22, style=filled, fillcolor="#0f172a", color="#0f172a"];
+  A1 [label="کاربر پیام را می‌نویسد و ارسال را می‌زند"];
+  D1 [shape=diamond, style=filled, fillcolor="#fef9c3", color="#ca8a04", label="نشست رمزنگاری\nبا گیرنده هست؟", margin="0.02,0.02"];
+  A2 [label="دریافت کلیدهای گیرنده از سرور:\nکلید هویت، پیش‌کلید امضاشده،\nیک پیش‌کلید یک‌بارمصرف"];
+  A3 [label="ساخت راز مشترک با ECDH و\nاستخراج کلیدها با HKDF"];
+  A4 [label="مشتق‌کردن کلید پیام از زنجیره و\nرمزگذاری با AES-256 و HMAC-SHA256"];
+  A5 [label="ارسال از کانال امن Noise Pipes به سرور"];
+  D2 [shape=diamond, style=filled, fillcolor="#fef9c3", color="#ca8a04", label="اتصال برقرار\nاست؟", margin="0.02,0.02"];
+  Q  [label="نمایش آیکن ساعت\nو تلاش مجدد", fillcolor="#fee2e2", color="#dc2626"];
+  A6 [label="سرور پیام رمزشده را به گیرنده می‌رساند\n(اگر آفلاین است تا اتصال بعدی نگه می‌دارد)"];
+  F  [shape=box, style=filled, fillcolor="#0f172a", color="#0f172a", label="", width=3.2, height=0.07, fixedsize=true];
+  B1 [label="گیرنده رمزگشایی می‌کند\nو رسید تحویل می‌فرستد"];
+  B2 [label="فرستنده تیک ارسال\nرا می‌بیند"];
+  J  [shape=box, style=filled, fillcolor="#0f172a", color="#0f172a", label="", width=3.2, height=0.07, fixedsize=true];
+  start -> A1 -> D1;
+  D1 -> A2 [label=" خیر"]; A2 -> A3; A3 -> A4;
+  D1 -> A4 [label=" بله"];
+  A4 -> A5 -> D2;
+  D2 -> Q [label=" خیر"]; Q -> D2 [constraint=false];
+  D2 -> A6 [label=" بله"];
+  A6 -> F; F -> B1; F -> B2; B1 -> J; B2 -> J; J -> endN;
+  {rank=same; D2; Q;}
+}

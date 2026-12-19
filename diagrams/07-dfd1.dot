@@ -1,0 +1,24 @@
+digraph DFD1 {
+  rankdir=TB; nodesep=0.5; ranksep=0.8; pad=0.25; bgcolor="white";
+  node [fontname="DejaVu Sans", fontsize=13];
+  edge [fontname="DejaVu Sans", fontsize=11, color="#475569", arrowsize=0.8];
+  U [shape=box, style=filled, fillcolor="#fef9c3", color="#ca8a04", label="کاربر"];
+  p1 [shape=ellipse, style=filled, fillcolor="#e0e7ff", color="#4f46e5", label="۱\nثبت‌نام و\nاحراز هویت"];
+  p2 [shape=ellipse, style=filled, fillcolor="#e0e7ff", color="#4f46e5", label="۲\nرمزنگاری و\nارسال پیام"];
+  p3 [shape=ellipse, style=filled, fillcolor="#e0e7ff", color="#4f46e5", label="۳\nتحویل و رسید"];
+  p4 [shape=ellipse, style=filled, fillcolor="#e0e7ff", color="#4f46e5", label="۴\nمدیریت گروه و\nدستگاه‌ها"];
+  d1 [shape=cds, style=filled, fillcolor="#dcfce7", color="#16a34a", label="D1 حساب و کلیدها"];
+  d2 [shape=cds, style=filled, fillcolor="#dcfce7", color="#16a34a", label="D2 صف پیام‌های\nتحویل‌نشده"];
+  d3 [shape=cds, style=filled, fillcolor="#dcfce7", color="#16a34a", label="D3 گروه‌ها و اعضا"];
+  U -> p1 [label="شماره، کد تأیید"];
+  p1 -> d1 [label="کلید هویت، پیش‌کلیدها"];
+  U -> p2 [label="متن یا رسانه"];
+  d1 -> p2 [label="پیش‌کلید گیرنده"];
+  p2 -> d2 [label="پیام رمزشده"];
+  d2 -> p3 [label="پیام در انتظار"];
+  p3 -> U [label="پیام رمزشده، تیک‌ها"];
+  U -> p4 [label="افزودن عضو، QR"];
+  p4 -> d3 [label="اعضا و Sender Key"];
+  p4 -> d1 [label="دستگاه همراه"];
+  d3 -> p2 [label="فهرست اعضا"];
+}

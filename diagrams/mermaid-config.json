@@ -1,0 +1,14 @@
+{
+  "theme": "base",
+  "themeVariables": {
+    "fontFamily": "DejaVu Sans, Tahoma, sans-serif",
+    "fontSize": "17px",
+    "primaryColor": "#e0e7ff",
+    "primaryBorderColor": "#4f46e5",
+    "primaryTextColor": "#0f172a",
+    "lineColor": "#475569",
+    "tertiaryColor": "#f8fafc"
+  },
+  "flowchart": { "htmlLabels": true, "curve": "basis", "padding": 14 },
+  "sequence": { "mirrorActors": false, "useMaxWidth": true }
+}
